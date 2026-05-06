@@ -1,0 +1,8 @@
+{
+  "appId": "com.axisshield.analystquest",
+  "appName": "Analyst's Quest",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
